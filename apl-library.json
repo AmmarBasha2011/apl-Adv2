@@ -1,0 +1,20 @@
+{
+  "name": "Adv2",
+  "package": "Adv2",
+  "version": "1.0.0",
+  "title": "مكتبة Adv2 للغة APL",
+  "description": "مكتبة Adv2 للغة APL. كلمات عربية للغة APL تلف حزمة Adv2.",
+  "entry": "Adv2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Adv2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "Adv2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-Adv2"
+}
