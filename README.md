@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة Adv2 للغة APL
 
 مكتبة Adv2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `Adv2`.
